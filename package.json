@@ -1,0 +1,7 @@
+{
+  "name": "logement-social",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demandes de logement social — dépôt témoin de démonstration",
+  "scripts": { "test": "node --test \"tests/*.test.js\"" }
+}
